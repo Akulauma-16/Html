@@ -1,0 +1,25 @@
+
+    .u1{
+        color: violet;
+        background-color: yellow ;
+    }
+    .u2{
+        color: pink;
+        background-color: black;
+    }
+    .u3{
+        color: aqua;
+        background-color: orange;
+    }
+    .u4{
+        color: peru;
+        background-color: green;
+    }
+    .u5>img{
+        border: 10px solid pink;    
+        border-radius: 50%;
+        height: 300px;
+        width:300px;
+        margin-left:200px;
+        
+    }
